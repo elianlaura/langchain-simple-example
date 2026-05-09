@@ -2,6 +2,8 @@
 
 Small, self-contained LangChain demos for summarizing Human Activity Recognition
 (HAR) experiment metrics and for generating a weather report summary.
+This project reflects the strength of my skills and knowledge acquired from the
+Coursera DeepLearning.ai course "Generative AI with Large Language Models".
 
 ## Requirements
 
